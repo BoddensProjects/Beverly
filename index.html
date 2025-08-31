@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beverly | Luxury Bags & Luggage</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .color-dot { width: 20px; height: 20px; border-radius: 50%; display: inline-block; cursor: pointer; }
+  </style>
+</head>
+<body class="bg-[#f9f9f9] text-gray-900 font-serif">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+    <div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+      <h1 class="text-3xl font-bold uppercase">Beverly</h1>
+      <button class="md:hidden text-2xl" id="menu-btn">&#9776;</button>
+      <ul class="hidden md:flex space-x-8 text-lg text-gray-700" id="menu">
+        <li><a href="#home" class="hover:text-black">Home</a></li>
+        <li><a href="#collection" class="hover:text-black">Collection</a></li>
+        <li><a href="#discount" class="hover:text-black">Discounts</a></li>
+        <li><a href="#about" class="hover:text-black">About</a></li>
+        <li><a href="#contact" class="hover:text-black">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="pt-32 pb-20 text-center bg-gradient-to-b from-white to-gray-100">
+    <h2 class="text-6xl font-bold uppercase tracking-wide">Luxury. Timeless. Beverly.</h2>
+    <p class="text-xl text-gray-600 mt-6 max-w-xl mx-auto">Discover premium bags, backpacks, and luggage designed for elegance and durability.</p>
+    <a href="#collection" class="mt-8 inline-block bg-black text-white px-8 py-4 rounded-full hover:bg-gray-800 transition">Explore Collection</a>
+  </section>
+
+  <!-- Discount Banner -->
+  <section id="discount" class="bg-black text-white py-10 text-center">
+    <h3 class="text-4xl font-semibold uppercase mb-4">Exclusive Offer</h3>
+    <p class="text-lg">Get <span class="font-bold">20% OFF</span> your first purchase – Limited Time Only!</p>
+    <a href="#collection" class="mt-6 inline-block bg-white text-black px-6 py-3 rounded-full hover:bg-gray-200 transition">Shop Now</a>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection" class="py-20 max-w-7xl mx-auto px-6">
+    <h3 class="text-4xl font-semibold text-center mb-14 uppercase">Signature Collection</h3>
+    <div class="grid md:grid-cols-3 gap-12">
+      <!-- Product Card -->
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag2.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$250</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag3.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$350</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag4.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$399</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag5.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$450</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag6.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$450</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag7.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$250</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag8.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$450</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag9.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$400</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag10.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$780</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag11.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$490</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="overflow-hidden rounded-xl shadow-lg">
+          <img id="bag1" src="bag12.jpg" alt="Bag" class="w-full h-80 object-cover transform group-hover:scale-110 transition duration-500">
+        </div>
+        <div class="text-center mt-6">
+          <h4 class="text-2xl font-semibold">Beverly Luxe Tote</h4>
+          <p class="text-gray-600 mt-2">An iconic statement piece with timeless style.</p>
+          <p class="mt-4 text-xl font-bold">$450</p>
+          <div class="mt-4 space-x-3">
+            <span class="color-dot bg-black" onclick="changeColor('bag1','000000')"></span>
+            <span class="color-dot bg-gray-700" onclick="changeColor('bag1','555555')"></span>
+            <span class="color-dot bg-brown-700" style="background:#8B4513;" onclick="changeColor('bag1','8B4513')"></span>
+          </div>
+        </div>
+      </div>
+
+
+
+
+     
+      <!-- Duplicate similar product cards for backpack and luggage -->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-white text-center px-6">
+    <h3 class="text-4xl font-semibold mb-6 uppercase">About Beverly</h3>
+    <p class="max-w-3xl mx-auto text-gray-600 text-lg">
+      At Beverly, we redefine luxury through craftsmanship, timeless design, and sustainability.
+      Each piece blends elegance with durability, ensuring you travel in style wherever you go.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-50 px-6">
+    <h3 class="text-4xl font-semibold text-center mb-8 uppercase">Get In Touch</h3>
+    <form class="max-w-lg mx-auto space-y-6">
+      <input type="text" placeholder="Your Name" class="w-full border border-gray-300 p-4 rounded-lg">
+      <input type="email" placeholder="Your Email" class="w-full border border-gray-300 p-4 rounded-lg">
+      <textarea placeholder="Your Message" class="w-full border border-gray-300 p-4 rounded-lg h-32"></textarea>
+      <button type="submit" class="bg-black text-white px-8 py-4 rounded-full hover:bg-gray-800 transition">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 border-t border-gray-200 bg-white">
+    <p class="text-gray-600">&copy; 2025 Beverly. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+
+    function changeColor(id, color) {
+      document.getElementById(id).src = `https://via.placeholder.com/500x400/${color}/FFFFFF`;
+    }
+  </script>
+</body>
+</html>
